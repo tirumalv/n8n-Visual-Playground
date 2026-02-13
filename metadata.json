@@ -1,0 +1,5 @@
+{
+  "name": "n8n Visual Playground",
+  "description": "A visual workflow automation simulator inspired by n8n. Create nodes, connect them, and use Gemini AI to simulate complex workflow executions and data transformations.",
+  "requestFramePermissions": []
+}
